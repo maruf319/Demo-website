@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Updraft, a marketing agency</title>
+<meta name="description" content="Updraft is a marketing agency for strategy, brand, content and media.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%231560ff'/%3E%3Cpath d='M16 5l7 8-7 14-7-14z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Shared artwork -->
+<svg width="0" height="0" class="defs" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="cloud-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity=".35"/>
+    </linearGradient>
+    <clipPath id="cloud-clip">
+      <circle cx="38" cy="66" r="34"/><circle cx="92" cy="48" r="46"/><circle cx="142" cy="64" r="36"/>
+      <rect x="4" y="56" width="192" height="44" rx="22"/>
+    </clipPath>
+    <symbol id="cloud" viewBox="0 0 200 100">
+      <g clip-path="url(#cloud-clip)"><rect width="200" height="100" fill="url(#cloud-fill)"/></g>
+    </symbol>
+  </defs>
+</svg>
+
+<main>
+  <section class="panel hero" id="top">
+    <canvas class="scene" data-scene="hero" aria-hidden="true"></canvas>
+    <svg class="kite" aria-hidden="true">
+      <path class="kite-string"/>
+      <path class="kite-tail"/>
+      <g class="kite-bows"></g>
+      <g class="kite-body">
+        <path d="M0-62L-58 0H0z" fill="#fff"/>
+        <path d="M0-62L58 0H0z" fill="#d5e5ff"/>
+        <path d="M-58 0L0 112V0z" fill="#f39a9b"/>
+        <path d="M58 0L0 112V0z" fill="#fff"/>
+      </g>
+    </svg>
+
+    <header class="nav">
+      <a class="wordmark" href="#top">UPDRAFT</a>
+      <nav aria-label="Main">
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <div class="hero-copy">
+      <h1>We get brands <br>off the ground</h1>
+      <p>A marketing agency for strategy, brand, content and media.</p>
+      <a class="button" href="#contact">Start a project</a>
+    </div>
+  </section>
+
+  <section class="panel services" id="services" aria-label="Services">
+    <canvas class="scene" data-scene="range" aria-hidden="true"></canvas>
+
+    <div class="service-copy">
+      <div role="tabpanel" id="p-strategy" aria-labelledby="t-strategy">
+        <h2>Strategy</h2>
+        <p>Find the one thing worth saying, and the people who need to hear it.</p>
+      </div>
+      <div role="tabpanel" id="p-brand" aria-labelledby="t-brand" hidden>
+        <h2>Brand</h2>
+        <p>A name, a look and a voice people recognise at a glance.</p>
+      </div>
+      <div role="tabpanel" id="p-content" aria-labelledby="t-content" hidden>
+        <h2>Content</h2>
+        <p>Film, photography and writing made for the place it will be seen.</p>
+      </div>
+      <div role="tabpanel" id="p-media" aria-labelledby="t-media" hidden>
+        <h2>Media</h2>
+        <p>The right budget in the right channels, adjusted as we learn.</p>
+      </div>
+    </div>
+
+    <div class="switch" role="tablist" aria-label="Services">
+      <button role="tab" id="t-strategy" aria-controls="p-strategy" aria-selected="true">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2a10 10 0 100 20 10 10 0 000-20zm4.9 5.1l-3 6.8-6.8 3 3-6.8z"/></svg>Strategy</button>
+      <button role="tab" id="t-brand" aria-controls="p-brand" aria-selected="false" tabindex="-1">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 015 5v3.500H13.500V2zM2 7a5 5 0 015-5h3.500v20H7a5 5 0 01-5-5zM13.500 13.500H22V17a5 5 0 01-5 5h-3.500z"/></svg>Brand</button>
+      <button role="tab" id="t-content" aria-controls="p-content" aria-selected="false" tabindex="-1">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M7 3h10a5 5 0 015 5v8a5 5 0 01-5 5H7a5 5 0 01-5-5V8a5 5 0 015-5zm3 5.200v7.600a.8.800 0 001.200.700l6-3.800a.8.800 0 000-1.400l-6-3.800a.8.800 0 00-1.200.700z"/></svg>Content</button>
+      <button role="tab" id="t-media" aria-controls="p-media" aria-selected="false" tabindex="-1">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3.300v15.400a1.300 1.300 0 01-2 1.100L11.500 16H11v3.500a2.500 2.500 0 01-5 0v-3.600A5 5 0 017 6h4.500L17 2.200a1.300 1.300 0 012 1.100zM21 8.500a3.500 3.500 0 010 5z"/></svg>Media</button>
+    </div>
+  </section>
+
+  <section class="work" id="work" aria-labelledby="work-title">
+    <h2 id="work-title">Recent work</h2>
+
+    <div class="mosaic">
+      <div class="column">
+        <!-- Cirro -->
+        <figure class="panel tile tall cirro">
+          <canvas class="scene" data-scene="dusk" aria-hidden="true"></canvas>
+          <p class="poster">Lighter <br>than usual</p>
+          <svg class="can" viewBox="0 0 220 420" role="img" aria-label="A pale blue drinks can floating above the clouds">
+            <defs>
+              <linearGradient id="can-body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef3ff"/><stop offset=".5" stop-color="#b9cbf8"/><stop offset="1" stop-color="#7f90e0"/></linearGradient>
+              <linearGradient id="can-shade"><stop offset="0" stop-color="#2b2a6b" stop-opacity=".55"/><stop offset=".2" stop-color="#2b2a6b" stop-opacity=".05"/><stop offset=".32" stop-color="#fff" stop-opacity=".38"/><stop offset=".46" stop-color="#fff" stop-opacity="0"/><stop offset=".75" stop-color="#2b2a6b" stop-opacity=".12"/><stop offset="1" stop-color="#2b2a6b" stop-opacity=".6"/></linearGradient>
+              <linearGradient id="can-metal"><stop offset="0" stop-color="#8d90b5"/><stop offset=".3" stop-color="#fff"/><stop offset=".6" stop-color="#b9bcd6"/><stop offset="1" stop-color="#7376a0"/></linearGradient>
+              <clipPath id="can-clip"><path d="M34 22Q110 38 186 22C188 40 208 44 208 66V364C208 386 192 388 188 404Q110 420 32 404C28 388 12 386 12 364V66C12 44 32 40 34 22z"/></clipPath>
+            </defs>
+            <g clip-path="url(#can-clip)">
+              <rect width="220" height="420" fill="url(#can-body)"/>
+              <circle cx="110" cy="226" r="58" fill="#f39a9b"/>
+              <use href="#cloud" x="-6" y="222" width="170" height="85"/>
+              <use href="#cloud" x="92" y="256" width="150" height="75"/>
+              <text x="110" y="132" text-anchor="middle" font-size="50" font-weight="700" letter-spacing="-2.500" fill="#3c4299">cirro</text>
+              <path d="M0 0H220V46Q110 72 0 46zM0 382Q110 404 220 382V420H0z" fill="url(#can-metal)"/>
+              <rect width="220" height="420" fill="url(#can-shade)"/>
+            </g>
+            <ellipse cx="110" cy="21" rx="77" ry="13" fill="url(#can-metal)"/>
+            <ellipse cx="110" cy="22" rx="68" ry="9.500" fill="#8f93ba"/>
+            <ellipse cx="110" cy="23" rx="18" ry="4.500" fill="#d9dcf0"/>
+          </svg>
+          <canvas class="scene" data-scene="front" aria-hidden="true"></canvas>
+          <figcaption><span>Cirro</span><span>Campaign</span></figcaption>
+        </figure>
+
+        <!-- Halden -->
+        <figure class="panel tile square halden">
+          <svg class="art" viewBox="0 0 700 700" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Halden stationery: a letterhead and two business cards">
+            <defs>
+              <linearGradient id="hal-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b3b1dc"/><stop offset="1" stop-color="#dcd9ec"/></linearGradient>
+              <linearGradient id="hal-card" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b83cf"/><stop offset="1" stop-color="#544c9f"/></linearGradient>
+              <linearGradient id="hal-fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8b83cf"/><stop offset="1" stop-color="#8b83cf" stop-opacity="0"/></linearGradient>
+              <filter id="soft" x="-40%" y="-40%" width="180%" height="190%"><feDropShadow dx="0" dy="26" stdDeviation="24" flood-color="#453e8c" flood-opacity=".28"/></filter>
+              <symbol id="steps" viewBox="0 0 80 80"><path d="M0 80V60H20V40H40V20H60V0H80V80z"/></symbol>
+            </defs>
+            <rect width="700" height="700" fill="url(#hal-bg)"/>
+            <g transform="translate(-14 14) rotate(-14 350 350) translate(28 20) scale(.9)">
+              <g filter="url(#soft)">
+                <rect x="190" y="70" width="330" height="460" rx="10" fill="#fff"/>
+              </g>
+              <use href="#steps" x="222" y="104" width="38" height="38" fill="#544c9f"/>
+              <path d="M190 530V450H265V385H340V320H415V255H520V520a10 10 0 01-10 10H200a10 10 0 01-10-10z" fill="url(#hal-fade)" opacity=".5"/>
+              <g filter="url(#soft)">
+                <rect x="96" y="372" width="270" height="164" rx="12" fill="url(#hal-card)"/>
+                <use href="#steps" x="200" y="422" width="62" height="62" fill="#fff"/>
+              </g>
+              <g filter="url(#soft)">
+                <rect x="390" y="430" width="270" height="164" rx="12" fill="#fff"/>
+                <text x="416" y="478" font-size="27" font-weight="600" letter-spacing="-1" fill="#544c9f">Halden</text>
+                <rect x="416" y="548" width="92" height="7" rx="3.500" fill="#cfcbe8"/>
+                <rect x="416" y="563" width="62" height="7" rx="3.500" fill="#cfcbe8"/>
+              </g>
+            </g>
+          </svg>
+          <figcaption><span>Halden</span><span>Identity</span></figcaption>
+        </figure>
+      </div>
+
+      <div class="column">
+        <!-- Good Morning -->
+        <figure class="panel tile square billboard">
+          <svg class="art" viewBox="0 0 700 700" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A billboard reading Morning standing among the clouds">
+            <defs>
+              <linearGradient id="bb-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d2ea"/><stop offset="1" stop-color="#e6e9ec"/></linearGradient>
+              <linearGradient id="bb-ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b3d2e5"/><stop offset="1" stop-color="#dfe7ec"/></linearGradient>
+              <linearGradient id="bb-face" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#a5d3f7"/></linearGradient>
+              <linearGradient id="bb-shadow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6d9dbb" stop-opacity=".6"/><stop offset="1" stop-color="#6d9dbb" stop-opacity="0"/></linearGradient>
+              <clipPath id="bb-clip"><rect x="142" y="196" width="416" height="208" rx="16"/></clipPath>
+            </defs>
+            <rect width="700" height="520" fill="url(#bb-bg)"/>
+            <use href="#cloud" x="-40" y="120" width="300" height="150" opacity=".75"/>
+            <use href="#cloud" x="500" y="70" width="250" height="125" opacity=".6"/>
+            <rect y="520" width="700" height="180" fill="url(#bb-ground)"/>
+            <path d="M212 520H226L300 700H270zM474 520H488L590 700H560z" fill="url(#bb-shadow)"/>
+            <rect x="212" y="400" width="14" height="120" fill="#39556b"/><rect x="474" y="400" width="14" height="120" fill="#39556b"/>
+            <rect x="130" y="184" width="440" height="232" rx="26" fill="#fff"/>
+            <g clip-path="url(#bb-clip)">
+              <rect x="142" y="196" width="416" height="208" fill="url(#bb-face)"/>
+              <circle cx="350" cy="404" r="96" fill="#f39a9b"/>
+              <use href="#cloud" x="150" y="336" width="170" height="85"/><use href="#cloud" x="370" y="322" width="200" height="100"/>
+              <text x="350" y="286" text-anchor="middle" font-size="72" font-weight="700" letter-spacing="-3.500" fill="#fff">Morning</text>
+            </g>
+            <use href="#cloud" x="420" y="424" width="240" height="120"/>
+          </svg>
+          <figcaption><span>Morning Coffee</span><span>Outdoor</span></figcaption>
+        </figure>
+
+        <!-- Nod -->
+        <figure class="panel tile tall nod">
+          <svg class="phone" viewBox="0 0 390 800" role="img" aria-label="The Nod sleep app open on a phone">
+            <defs>
+              <linearGradient id="nod-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3d4aa0"/><stop offset="1" stop-color="#c3b9e6"/></linearGradient>
+              <clipPath id="nod-clip"><rect x="26" y="136" width="338" height="332" rx="28"/></clipPath>
+            </defs>
+            <rect width="390" height="800" rx="62" fill="#15161c"/>
+            <rect x="10" y="10" width="370" height="780" rx="53" fill="#ececef"/>
+            <rect x="140" y="24" width="110" height="32" rx="16" fill="#15161c"/>
+            <text x="62" y="46" font-size="16" font-weight="600" fill="#1d1e26" text-anchor="middle">9:41</text>
+            <rect x="312" y="34" width="26" height="13" rx="4" fill="#1d1e26"/>
+            <rect x="26" y="72" width="338" height="52" rx="26" fill="#fff"/>
+            <text x="50" y="104" font-size="18" font-weight="600" fill="#1d1e26">Tonight</text>
+            <circle cx="337" cy="98" r="16" fill="#f39a9b"/>
+            <g clip-path="url(#nod-clip)">
+              <rect x="26" y="136" width="338" height="332" fill="url(#nod-sky)"/>
+              <path d="M232 214a78 78 0 1026 118 66 66 0 01-26-118z" fill="#fff"/>
+              <use href="#cloud" x="6" y="346" width="210" height="105"/>
+              <use href="#cloud" x="206" y="300" width="190" height="95" opacity=".8"/>
+            </g>
+            <rect x="26" y="480" width="338" height="210" rx="28" fill="#fff"/>
+            <text font-size="28" font-weight="600" letter-spacing="-1" fill="#1d1e26"><tspan x="50" y="530">Slow rain over</tspan><tspan x="50" y="563">a tin roof</tspan></text>
+            <text x="50" y="600" font-size="17" fill="#666977">45 minutes</text>
+            <rect x="50" y="642" width="290" height="6" rx="3" fill="#e3e4ea"/><rect x="50" y="642" width="104" height="6" rx="3" fill="#1560ff"/><circle cx="154" cy="645" r="9" fill="#1560ff"/>
+            <rect x="26" y="702" width="163" height="56" rx="28" fill="#fff"/><rect x="201" y="702" width="163" height="56" rx="28" fill="#1560ff"/>
+            <text x="107" y="736" font-size="18" font-weight="500" text-anchor="middle" fill="#1560ff">Back</text>
+            <text x="282" y="736" font-size="18" font-weight="500" text-anchor="middle" fill="#fff">Listen</text>
+            <rect x="130" y="772" width="130" height="5" rx="2.500" fill="#15161c"/>
+          </svg>
+          <figcaption><span>Nod</span><span>App launch</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel contact" id="contact" aria-labelledby="contact-title">
+    <h2 id="contact-title">Let’s talk</h2>
+    <a class="button" href="mailto:hello@updraft.example">hello@updraft.example</a>
+  </section>
+</main>
+
+<footer>
+  <a class="wordmark" href="#top">UPDRAFT</a>
+  <span>© 2026</span>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
